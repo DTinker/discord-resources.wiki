@@ -15,7 +15,7 @@ If you get an error while installing that says something along the lines of `Mic
   - When it's finished installing, run `python -m pip install -U https://github.com/leovoel/BeautifulDiscord/archive/master.zip` again and it shyould work.
 
 3. Apply BeautifulDiscord
-Make sure that you have the version(s) of Discord that you would like to have BeautifulDiscord applied to, and in the command prompt, type `python -m beautifuldiscord --css path/to/your.css` and it'll automatically detect the open Discord instances and apply itself to them.
+Make sure that you have the version(s) of Discord that you would like to have BeautifulDiscord applied to, and in the command prompt, type `python -m beautifuldiscord` and it will generate a css file for you to edit. Alternatively, you can use `python -m beautifuldiscord --css path/to/your.css` and it'll automatically detect the open Discord instances and apply itself to them.
 
 4. Reapplying
 In the event that a Discord update causes BeautifulDiscord to unload, or it unloads in a crash, you can easily reapply it by following the instructions in step 3, as BeautifulDiscord is fairly forwards-compatible.
