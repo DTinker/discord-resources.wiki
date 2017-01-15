@@ -1,11 +1,11 @@
-#### NOTE: This tutorial is intended for those that do quite understand the installation instructions on the BeautifulDiscord repository, or are having issues while trying to install it.
+#### NOTE: This tutorial is intended for those that do not quite understand the installation instructions on the BeautifulDiscord repository, or are having issues while trying to install it.
 
 ### Installing BeautifulDiscord
 #### 1. Install Python
 
 BeauifulDiscord is created in the Python programming language, and as such you must install it.
 Open <https://www.python.org> in your preferred web browser and download the latest version.
-Install Python and at the end therre should be an option that says something along the lines of `Add to PATH`. If you don't check this, it'll make a future step slightly harder.
+Install Python and at the end there should be an option that says something along the lines of `Add to PATH`. If you don't check this, it'll make a future step slightly harder.
 
 #### 2. Install BeautifulDiscord
 
