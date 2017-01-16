@@ -9,7 +9,7 @@ Install Python and at the end there should be an option that says something alon
 
 #### 2. Install BeautifulDiscord
 
-Open a command prompt/terminal (Search for `cmd` on Windows), and enter `python -m pip install -U https://github.com/leovoel/BeautifulDiscord/archive/master.zip`, this will download and install BeautifulDiscord so that you can use it. If you did not add Python to PATH, navigate to the directory of where Python is installed and run the command.
+[Open a command prompt/terminal](#opening-a-command-prompt), and enter `python -m pip install -U https://github.com/leovoel/BeautifulDiscord/archive/master.zip`, this will download and install BeautifulDiscord so that you can use it. If you did not add Python to PATH, navigate to the directory of where Python is installed and run the command.
 
 **NOTE:** If you get a `Syntax Error` when running this command, it means you are in the Python REPL. Type in `exit()` and then run the command again.
 
@@ -28,3 +28,13 @@ Make sure that you have the version(s) of Discord that you would like to have Be
 #### 4. Reapplying
 
 In the event that a Discord update causes BeautifulDiscord to unload, or it unloads in a crash, you can easily reapply it by following the instructions in step 3, as BeautifulDiscord is fairly forwards-compatible.
+
+### Opening a command prompt
+#### On Windows
+Press `Windows Key + R` to open the run dialog, type `cmd` and press Enter.
+
+#### On Mac
+Open Finder, Select Utilities under the Applications tab, then double-click on Terminal.
+
+#### On Linux
+This varies depending on what Linux distribution you are using, but if you are using Linux you should know.
