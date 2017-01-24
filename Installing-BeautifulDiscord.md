@@ -13,8 +13,8 @@ Install Python and at the end there should be an option that says something alon
 
 **NOTE:** If you get a `Syntax Error` when running this command, it means you are in the Python REPL. Type in `exit()` and then run the command again.
 
-If you get an error which says `Unable to find vcvarsall.bat`, download and install the [Microsoft Visual C++ Compiler for Python 2.7
-](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
+If you get an error which says `Unable to find vcvarsall.bat`, you may need to download and install the [Microsoft Visual C++ Compiler for Python 2.7
+](https://www.microsoft.com/en-us/download/details.aspx?id=44266). If the error persists, follow the next steps.
 
 If you get an error while installing that says something along the lines of `Microsoft Visual C++ 14.0 is required`, follow these steps.
 
