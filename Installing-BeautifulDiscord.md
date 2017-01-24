@@ -21,7 +21,7 @@ If you get an error while installing that says something along the lines of `Mic
  **A.** If you do not have Visual Studio 2015 installed, go to <http://landinghub.visualstudio.com/visual-cpp-build-tools> and download the Visual C++ Build Tools 2015. When it's done installing, run `python -m pip install -U https://github.com/leovoel/BeautifulDiscord/archive/master.zip` again and it should work.
 
  **B.** If you do have Visual Studio 2015 installed, it's a little bit harder.
-  - Open up the 'Change or remove a program' dialog, and find something along the lines of `Microsoft Visual Studio 2015` in the list. Double-click it and a dialog will appear. Press `Modify` then click on the `Visual C++` dropdown and check `Common Build Tools`. Press Ok and wait for it to install. This'll take a while.
+  - Open up the 'Change or remove a program' dialog, and find something along the lines of `Microsoft Visual Studio 2015` in the list. Double-click it and a dialog will appear. Press `Modify` then select `Programming Languages > Visual C++ > Common Tools for Visual C++ 2015`. Press Ok and wait for it to install. This'll take a while.
   - When it's finished installing, run `python -m pip install -U https://github.com/leovoel/BeautifulDiscord/archive/master.zip` again and it shyould work.
 
 #### 3. Apply BeautifulDiscord
