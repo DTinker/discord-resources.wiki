@@ -1,5 +1,7 @@
 #### NOTE: This tutorial is intended for those that do not quite understand the installation instructions on the BeautifulDiscord repository, or are having issues while trying to install it.
 
+**NOTE:** If you get a `Syntax Error` when running any command, it means you are in the Python REPL. Type in `exit()` and then run the command again.
+
 ### Installing BeautifulDiscord
 #### 1. Install Python
 
@@ -10,8 +12,6 @@ Install Python and at the end there should be an option that says something alon
 #### 2. Install BeautifulDiscord
 
 [Open a command prompt/terminal](#opening-a-command-prompt), and enter `python -m pip install -U https://github.com/leovoel/BeautifulDiscord/archive/master.zip`, this will download and install BeautifulDiscord so that you can use it. If you did not add Python to PATH, navigate to the directory of where Python is installed and run the command.
-
-**NOTE:** If you get a `Syntax Error` when running this command, it means you are in the Python REPL. Type in `exit()` and then run the command again.
 
 If you get an error which says `Unable to find vcvarsall.bat`, you may need to download and install the [Microsoft Visual C++ Compiler for Python 2.7
 ](https://www.microsoft.com/en-us/download/details.aspx?id=44266). If the error persists, follow the next steps.
