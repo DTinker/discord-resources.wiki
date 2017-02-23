@@ -26,7 +26,7 @@ If you get an error while installing that says something along the lines of `Mic
 
 #### 3. Apply BeautifulDiscord
 
-Make sure that you have the version(s) of Discord that you would like to have BeautifulDiscord applied to, and in the command prompt, type `python -m beautifuldiscord` and it will generate a css file for you to edit. Alternatively, you can use `python -m beautifuldiscord --css path/to/your.css` and it'll automatically detect the open Discord instances and apply itself to them.
+Make sure that you have the version(s) of Discord that you would like to have BeautifulDiscord applied to, and in the command prompt, type `python3 -m beautifuldiscord` and it will generate a css file for you to edit. Alternatively, you can use `python3 -m beautifuldiscord --css path/to/your.css` and it'll automatically detect the open Discord instances and apply itself to them.
 
 #### 4. Reapplying
 
