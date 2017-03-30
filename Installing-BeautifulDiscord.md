@@ -40,4 +40,4 @@ Press `Windows Key + R` to open the run dialog, type `cmd` and press Enter.
 Open Finder, Select Utilities under the Applications tab, then double-click on Terminal.
 
 #### On Linux
-This varies depending on what Linux distribution you are using, but if you are using Linux you should know.
+This varies depending on what Linux distribution you are using, but if you are using Linux you should know. It is probably in your applications under System tools.
