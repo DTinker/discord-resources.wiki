@@ -80,7 +80,7 @@ If no errors appear in console, it should be installed correctly. The default cs
 Plugins can be installed in `DiscordInjections/Plugins`, check [here](https://github.com/DiscordInjections) for a list of pre-made plugins.
 
 ### Troubleshooting
-If in the `npm install` you encounter an error similar to `"VCBuild.exe" exited with code -1` in Windows, use the following command:
+If in the `npm install` process you encounter an error similar to `"VCBuild.exe" exited with code -1` in Windows, use the following command:
 
     npm install --global --production windows-build-tools
 
