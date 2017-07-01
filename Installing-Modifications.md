@@ -74,7 +74,8 @@ Run the following code in CMD/Terminal while discord is open:
 ```
 git clone https://github.com/DiscordInjections/DiscordInjections
 cd DiscordInjections
-npm install```
+npm install
+```
 
 If no errors appear in console, it should be installed correctly. The default css is stored in `DiscordInjections/style.css`, but can be changed by running the following in Console (Ctrl + Shift + I): `_cssInjector.set("path/to/css");`
 
