@@ -1,10 +1,8 @@
-# BeautifulDiscord
-
-#### NOTE: This tutorial is intended for those that do not quite understand the installation instructions on the BeautifulDiscord repository, or are having issues while trying to install it.
+#### NOTE: This tutorial is intended for those that do not quite understand the installation instructions on mod's repository, or are having issues while trying to install it.
 
 **NOTE:** If you get a `Syntax Error` when running any command, it means you are in the Python REPL. Type in `exit()` and then run the command again.
 
-### Installing BeautifulDiscord
+# BeautifulDiscord
 #### 1. Install Python
 
 BeautifulDiscord is created in the Python programming language, and as such you must install it.
