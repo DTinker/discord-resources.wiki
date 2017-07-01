@@ -1,4 +1,6 @@
-|           | BeautifulDiscord | MyDiscord | DiscordInjections | DiscordMods|
-|-----------|:----------------:|:---------:|:-----------------:|:----------:|
-|   CSS     |        ✓         |     ✓     |         ✓         |      ✗     |
-|Javascript |        ✗         |     ✓     |         ✓         |      ✓     |
+|                 |CSS|JavaScript|
+|-----------------|:-:|:--------:|
+|BeautifulDiscord | ✓ | ✗        |
+|MyDiscord        | ✓ | ✓        |
+|DiscordInjections| ✓ | ✓        |
+|DiscordMods      | ✗ | ✓        |
