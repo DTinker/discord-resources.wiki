@@ -1,3 +1,5 @@
+# BeautifulDiscord
+
 #### NOTE: This tutorial is intended for those that do not quite understand the installation instructions on the BeautifulDiscord repository, or are having issues while trying to install it.
 
 **NOTE:** If you get a `Syntax Error` when running any command, it means you are in the Python REPL. Type in `exit()` and then run the command again.
@@ -5,7 +7,7 @@
 ### Installing BeautifulDiscord
 #### 1. Install Python
 
-BeauifulDiscord is created in the Python programming language, and as such you must install it.
+BeautifulDiscord is created in the Python programming language, and as such you must install it.
 Open <https://www.python.org> in your preferred web browser and download the latest version.
 Install Python and at the end there should be an option that says something along the lines of `Add to PATH`. If you don't check this, it'll make a future step slightly harder.
 
@@ -41,3 +43,45 @@ Open Finder, Select Utilities under the Applications tab, then double-click on T
 
 #### On Linux
 This varies depending on what Linux distribution you are using, but if you are using Linux you should know. It is probably in your applications under System tools.
+
+---
+
+# MyDiscord
+Follow the `BeautifulDiscord` guide, but replace `beautifuldiscord` with `mydiscord`, and use `https://github.com/justinoboyle/mydiscord/archive/master.zip` instead
+
+---
+
+# DiscordInjections
+#### NOTE: This tutorial is intended for those that do not quite understand the installation instructions on the DiscordInjections repository, or are having issues while trying to install it.
+
+### Installing DiscordInjections
+#### 1. Install git
+
+Find your download on <https://git-scm.com/downloads> and install it. On Linux, check if git is not already installed, or maybe available in your package manager.
+
+Check if it's properly installed with `git --version`
+
+#### 2. Install npm
+
+Download node.js on <https://www.npmjs.com/get-npm> or find it in your package manager, and run through installment.
+
+Check if it's properly installed with `npm -v`
+
+#### 3. Install DiscordInjections
+
+Run the following code in CMD/Terminal while discord is open:
+
+```
+git clone https://github.com/DiscordInjections/DiscordInjections
+cd DiscordInjections
+npm install```
+
+If no errors appear in console, it should be installed correctly. The default css is stored in `DiscordInjections/style.css`, but can be changed by running the following in Console (Ctrl + Shift + I): `_cssInjector.set("path/to/css");`
+
+Plugins can be installed in `DiscordInjections/Plugins`, check [here](https://github.com/DiscordInjections) for a list of pre-made plugins.
+
+---
+
+# DiscordMods
+
+#### TODO
