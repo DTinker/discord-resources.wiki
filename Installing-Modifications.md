@@ -88,4 +88,24 @@ If in the `npm install` process you encounter an error similar to `"VCBuild.exe"
 
 # DiscordMods
 
-#### TODO
+1. Download the binary from [GH releases](https://github.com/tscs37/discord.mods/releases)
+
+2. Windows users need to add the `.exe` extension, this is a bug in our build system but shouldn't pose a problem
+
+3. Open a terminal and run `./installer --ext-asar=false` or `installer --ext-asar` depending on your system, the installer will guide you through the installation
+
+4. Done! After the first startup, you should see a `.discord.mods` folder in your home directory. You can customize the look and feel of your client by creating the file `theme.css` inside that folder
+
+### Troubleshooting
+
+#### Install Fails with an error relating to `app.asar`
+
+You can try the more mature and stable ext-asar mode, this is the default when nothing is specified, simple replace `--ext-asar=false` with `--ext-asar=true` or omit it.
+
+**Note** This requires installing node.js and the utility `asar` so it is available in the command line.
+
+#### Install completes without error but I don't see any change
+
+First, press Ctrl+I to open the console and check if it contains log messages from Discord.Mods.
+
+If not, navigate to your Discord installation directory and check the app.asar has been unpacked correctly or when using the ext-asar engine, has been patched correctly. If it is unpacked but the file `app.asar` is still present, check that `app.asar.bak` exists and delete `app.asar`, then it should work.
